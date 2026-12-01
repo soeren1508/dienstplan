@@ -1,4 +1,4 @@
-# Dienstplan 2026 – Tierarztpraxis Hamburg
+# Dienstplan 2026/2027 – Tierarztpraxis Hamburg
 
 Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Render (Free, Frankfurt).
 
@@ -10,6 +10,14 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
 - `rules.py` – alte Regelprüfung; live genutzt wird `_validate_plan()` in `app.py`
 - `templates/index.html` – komplette Oberfläche (HTML+CSS+JS in einer Datei)
 - `static/sw.js` – Service Worker, cached nur statische Dateien, nie HTML/API
+
+## Wochennummern (seit Dez 2026: 2026 + 2027)
+- Intern zählt `kw` durchlaufend ab KW 1/2026: 1–53 = 2026 (2026 hat KW 53), 54 = KW 1/2027 … 105 = KW 52/2027.
+  Helfer in `config.py`: `kw_montag()`, `kw_aus_datum()`, `kw_anzeige()`; im Frontend `kwAusDatum()`, `kwIso()`, `kwText()`.
+- `overrides.json`-Schlüssel sind diese internen Nummern ("54" = KW 1/2027). Alte Einträge unverändert gültig.
+- Gerade/ungerade (Deborah, Schul-Rhythmus, Emilia) läuft durchlaufend weiter → nach KW 53/2026 kippt die
+  Zuordnung zur ISO-KW (KW 1/2027 = intern 54 = „gerade“).
+- Für 2027 fehlen noch: Urlaubsplanung 2027 (Excel), Samstags-Rotation (`SA_ARZT`/`SA_TFA`), Schulferien 2027.
 
 ## Daten und Persistenz
 - `overrides.json`, `vacation_overrides.json`, `overtime_rotation.json`, `dismissed_issues.json`

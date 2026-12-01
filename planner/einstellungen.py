@@ -59,7 +59,8 @@ SCHULE_FEST = {"Pauline": {2: "ganz"}}
 SCHULE_DO_FR = ("Molly", "Matthias")
 SCHULE_ANKER_KW = 37          # Block 0 = Molly kommt Do ab 15:30
 SCHULE_BLOCK_WOCHEN = 2
-SCHULFERIEN_KW = {43, 44, 52, 53}   # Hamburg: Herbstferien, Weihnachten
+SCHULFERIEN_KW = {43, 44, 52, 53}   # Hamburg 2026: Herbstferien, Weihnachten
+# ❓ Schulferien 2027 noch eintragen (durchlaufende Nr.: KW 1/2027 = 54, siehe config.py)
 
 
 def schule(person: str, kw: int, di: int) -> str | None:

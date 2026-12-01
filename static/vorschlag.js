@@ -71,14 +71,14 @@
 
   async function oeffnen() {
     const panel = document.getElementById("vs-panel");
-    panel.innerHTML = `<h3>Woche planen · KW ${currentKw}</h3><div class="vs-sub">wird berechnet … Nur diese Woche, manuelle Einträge bleiben unverändert.</div>`;
+    panel.innerHTML = `<h3>Woche planen · ${typeof kwText === 'function' ? kwText(currentKw) : 'KW ' + currentKw}</h3><div class="vs-sub">wird berechnet … Nur diese Woche, manuelle Einträge bleiben unverändert.</div>`;
     document.getElementById("vs-overlay").classList.add("offen");
     try {
       const r = await fetch(`/api/vorschlag/${currentKw}`, { credentials: "same-origin" });
       if (!r.ok) throw new Error((r.status === 401 || r.status === 403) ? "Bitte zuerst PIN eingeben" : `Fehler ${r.status}`);
       daten = await r.json();
     } catch (e) {
-      panel.innerHTML = `<h3>Woche planen · KW ${currentKw}</h3><div class="vs-sub">${e.message}</div>
+      panel.innerHTML = `<h3>Woche planen · ${typeof kwText === 'function' ? kwText(currentKw) : 'KW ' + currentKw}</h3><div class="vs-sub">${e.message}</div>
         <div class="vs-knoepfe"><button data-a="zu">Schließen</button></div>`;
       panel.querySelector("[data-a=zu]").onclick = schliessen;
       return;
@@ -92,7 +92,7 @@
     const panel = document.getElementById("vs-panel");
     const a = daten.aenderungen;
     const v = daten.vorher.pflicht, n = daten.nachher.pflicht;
-    let html = `<h3>Woche planen · KW ${daten.kw}</h3>
+    let html = `<h3>Woche planen · ${typeof kwText === 'function' ? kwText(daten.kw) : 'KW ' + daten.kw}</h3>
       <div class="vs-sub">${a.length} Änderung${a.length !== 1 ? "en" : ""} ·
         Pflichtregel-Verstöße: ${v} → ${n} · Planer: ${daten.planer}<br>
         Manuelle Einträge bleiben unverändert.</div>`;

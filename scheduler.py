@@ -18,8 +18,10 @@ from config import (
 # Hilfsfunktionen
 # ---------------------------------------------------------------------------
 
-def kw_to_monday(kw: int, year: int = 2026) -> date:
-    return date.fromisocalendar(year, kw, 1)
+def kw_to_monday(kw: int) -> date:
+    """Montag der (durchlaufenden) Woche, siehe config.WOCHE1_MONTAG."""
+    from config import kw_montag
+    return kw_montag(kw)
 
 def week_dates(kw: int) -> List[date]:
     mo = kw_to_monday(kw)

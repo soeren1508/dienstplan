@@ -276,8 +276,9 @@ def _generate_all():
         for kw in range(17, 24):
             plans[kw] = generate_week(kw, all_vac, auffl, all_krank)
 
-    # KW24–52: auto-generiert
-    for kw in range(24, 53):
+    # KW24/2026 … KW52/2027: auto-generiert (durchlaufende Wochennummer, siehe config)
+    from config import KW_LETZTE
+    for kw in range(24, KW_LETZTE + 1):
         plans[kw] = generate_week(kw, all_vac, auffl, all_krank)
 
     _plan_cache = plans
@@ -289,8 +290,9 @@ _generate_all()
 
 
 def _iso_kw(d) -> int:
-    """ISO-Kalenderwoche für ein date-Objekt."""
-    return d.isocalendar()[1]
+    """Durchlaufende Wochennummer für ein Datum (2027 → 54 …), siehe config."""
+    from config import kw_aus_datum
+    return kw_aus_datum(d)
 
 
 def _load_overrides() -> dict:
@@ -343,9 +345,9 @@ def index():
 @app.route("/manifest.json")
 def manifest():
     data = {
-        "name": "Dienstplan 2026",
+        "name": "Dienstplan",
         "short_name": "Dienstplan",
-        "description": "Tierarztpraxis Hamburg – Dienstplan 2026",
+        "description": "Tierarztpraxis Hamburg – Dienstplan",
         "start_url": "/",
         "display": "standalone",
         "background_color": "#f5f6fa",
@@ -384,8 +386,13 @@ def api_plan(kw):
     tfas_display   = [p for p in TFAS if p not in TFAS_DISPLAY_ALS_AZUBI] + TFAS_MANUAL
     azubis_display = AZUBIS + TFAS_DISPLAY_ALS_AZUBI
 
+    from config import kw_anzeige
+    iso_kw, jahr = kw_anzeige(kw)
     return jsonify({
         "kw":        kw,
+        "iso_kw":    iso_kw,
+        "jahr":      jahr,
+        "dates_iso": [d.isoformat() for d in dates],
         "dates":     date_labels,
         "plan":      plan,
         "days":      DAYS,

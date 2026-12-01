@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>Dienstplan 2026 – Tierarztpraxis Hamburg</title>
+<title>Dienstplan – Tierarztpraxis Hamburg</title>
 <!-- PWA -->
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#1e293b">
@@ -1454,7 +1454,7 @@
 <div class="topbar">
   <!-- ── Zeile 1 (immer sichtbar) ── -->
   <div class="topbar-row1">
-    <h1>🐾 Dienstplan 2026</h1>
+    <h1>🐾 Dienstplan</h1>
 
     <div class="kw-nav">
       <button id="btn-prev">‹</button>
@@ -1618,15 +1618,29 @@
 "use strict";
 
 // ── State ─────────────────────────────────────────────────────────────────
-const KW_MIN = 17, KW_MAX = 52;
+// Durchlaufende Wochennummer (wie config.py): 1–53 = KW 1–53/2026,
+// 54 = KW 1/2027 … 105 = KW 52/2027. Angezeigt wird immer die echte KW (+ Jahr).
+const KW_MIN = 17, KW_MAX = 105;
+const WOCHE1_MONTAG_UTC = Date.UTC(2025, 11, 29);   // Montag KW 1/2026
+const WOCHE_MS = 7 * 86400000;
 
-function _currentIsoKw() {
-  const d = new Date();
-  const tmp = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-  tmp.setUTCDate(tmp.getUTCDate() + 4 - (tmp.getUTCDay() || 7));
-  const y0 = new Date(Date.UTC(tmp.getUTCFullYear(), 0, 1));
-  return Math.ceil((((tmp - y0) / 86400000) + 1) / 7);
+function kwAusDatum(d) {
+  const t = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  return Math.floor((t - WOCHE1_MONTAG_UTC) / WOCHE_MS) + 1;
 }
+// echte ISO-KW + Jahr einer durchlaufenden Woche
+function kwIso(kw) {
+  const tmp = new Date(WOCHE1_MONTAG_UTC + (kw - 1) * WOCHE_MS + 3 * 86400000); // Donnerstag
+  const jahr = tmp.getUTCFullYear();
+  const nr = Math.floor((tmp - Date.UTC(jahr, 0, 1)) / WOCHE_MS) + 1;
+  return { nr, jahr };
+}
+// Anzeige: "KW 45" (2026) bzw. "KW 1 ’27"
+function kwText(kw) {
+  const { nr, jahr } = kwIso(kw);
+  return jahr === 2026 ? `KW ${nr}` : `KW ${nr} ’${String(jahr).slice(2)}`;
+}
+function _currentIsoKw() { return kwAusDatum(new Date()); }
 
 let currentKw   = Math.max(KW_MIN, Math.min(KW_MAX, _currentIsoKw()));
 let planData    = null;
@@ -1905,7 +1919,7 @@ async function dismissIssue(kw, di, msg, person) {
 }
 
 async function loadKw(kw) {
-  showLoading(`KW ${kw} …`);
+  showLoading(`${kwText(kw)} …`);
   try {
     const [pr, vr] = await Promise.all([
       fetch(`/api/plan/${kw}`),
@@ -2060,10 +2074,13 @@ function balanceCls(fd, sd) {
 // Tage, die bereits vorbei sind, brauchen keine Warnungen mehr anzuzeigen.
 function filterPastIssues(rawDay, rawCell, dates) {
   const today = new Date(); today.setHours(0, 0, 0, 0);
+  const isoDaten = (planData && planData.dates_iso) || [];
   function parseDate(s) {
+    const i = dates.indexOf(s);
+    if (isoDaten[i]) return new Date(isoDaten[i] + "T00:00:00");
     const m = s && s.match(/^(\d+)\.(\d+)\.$/);
     if (!m) return null;
-    return new Date(2026, parseInt(m[2]) - 1, parseInt(m[1]));
+    return new Date(new Date().getFullYear(), parseInt(m[2]) - 1, parseInt(m[1]));
   }
   const dayOut = {}, cellOut = {};
   for (const [di, msgs] of Object.entries(rawDay)) {
@@ -2102,8 +2119,8 @@ function renderPlan(data, valid) {
     dates
   );
 
-  kwLabel.textContent     = `KW ${kw}`;
-  statusKw.textContent    = `KW ${kw}`;
+  kwLabel.textContent     = kwText(kw);
+  statusKw.textContent    = kwText(kw);
   statusDates.textContent = `${dates[0]} – ${dates[5]}`;
 
   const totalMods = Object.values(overrides).reduce((s,v) => s + Object.keys(v).length, 0);
@@ -2255,7 +2272,7 @@ function renderDayView(data, valid) {
   const di = currentDay;
 
   // Topbar + Bottom-Nav aktualisieren
-  kwLabel.textContent = `KW ${kw}`;
+  kwLabel.textContent = kwText(kw);
   const dayName = DAYS_FULL[di];
   const dayDate = dates[di] || "";
   dhDay.textContent  = dayName;
@@ -2597,10 +2614,10 @@ function closePopup() {
 
 // ── Edit buttons ──────────────────────────────────────────────────────────
 btnClearKw.addEventListener("click", async () => {
-  if (!confirm(`Alle manuellen Änderungen für KW ${currentKw} zurücksetzen?`)) return;
+  if (!confirm(`Alle manuellen Änderungen für ${kwText(currentKw)} zurücksetzen?`)) return;
   const r = await fetch(`/api/overrides/clear/${currentKw}`, { method: "POST" });
   if (r.status === 403) { showToast("Nicht autorisiert", "err"); return; }
-  showToast(`KW ${currentKw}: zurückgesetzt`, "ok");
+  showToast(`${kwText(currentKw)}: zurückgesetzt`, "ok");
   loadKw(currentKw);
 });
 
@@ -2638,12 +2655,7 @@ const MONTH_NAMES = ["Januar","Februar","März","April","Mai","Juni",
 let calYear  = new Date().getFullYear();
 let calMonth = new Date().getMonth();
 
-function isoKwFromDate(d) {
-  const tmp = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-  tmp.setUTCDate(tmp.getUTCDate() + 4 - (tmp.getUTCDay() || 7));
-  const y0 = new Date(Date.UTC(tmp.getUTCFullYear(), 0, 1));
-  return Math.ceil((((tmp - y0) / 86400000) + 1) / 7);
-}
+function isoKwFromDate(d) { return kwAusDatum(d); }   // durchlaufende Woche
 
 function renderCalendar() {
   calTitle.textContent = `${MONTH_NAMES[calMonth]} ${calYear}`;
@@ -2674,7 +2686,7 @@ function renderCalendar() {
     const opacity = inRange ? "" : ` style="opacity:0.35;pointer-events:none;"`;
 
     // KW-Zelle
-    html += `<div class="cal-kw-cell${selCls}" data-kw="${kw}"${opacity}>${inRange ? kw : ""}</div>`;
+    html += `<div class="cal-kw-cell${selCls}" data-kw="${kw}"${opacity}>${inRange ? kwIso(kw).nr : ""}</div>`;
 
     // Mo–So
     for (let d = 0; d < 7; d++) {
@@ -3024,7 +3036,7 @@ btnUsFreiOk.addEventListener("click", async () => {
     const data = await r.json();
     if (!data.ok) { showToast("Fehler: " + (data.error || "?"), "err"); return; }
     const dayNames = ["Mo","Di","Mi","Do","Fr","Sa"];
-    showToast(`${person}: Frei (ÜS-Abbau) am ${dayNames[di]} (KW ${kw}) eingetragen`, "ok");
+    showToast(`${person}: Frei (ÜS-Abbau) am ${dayNames[di]} (${kwText(kw)}) eingetragen`, "ok");
     usFreiOverlay.classList.remove("visible");
     if (kw === currentKw) await loadKw(kw);
   } catch(e) { showToast("Fehler: " + e.message, "err"); }
@@ -3077,10 +3089,10 @@ btnVacOk.addEventListener("click", async () => {
       vacResult.classList.add("visible");
       if (allI.length) {
         vacResult.classList.add("has-issues"); vacResult.classList.remove("no-issues");
-        vacResultTitle.textContent = `⚠ ${allI.length} Regelhinweis${allI.length !== 1 ? "e" : ""} in KW ${lastResult.kw}:`;
+        vacResultTitle.textContent = `⚠ ${allI.length} Regelhinweis${allI.length !== 1 ? "e" : ""} in ${kwText(lastResult.kw)}:`;
       } else {
         vacResult.classList.add("no-issues"); vacResult.classList.remove("has-issues");
-        vacResultTitle.textContent = `✓ Plan für KW ${lastResult.kw} regelkonform`;
+        vacResultTitle.textContent = `✓ Plan für ${kwText(lastResult.kw)} regelkonform`;
       }
       vacResultList.innerHTML = allI.map(m => `<li>${m}</li>`).join("");
       if (lastResult.suggestions?.length) {
@@ -3242,12 +3254,7 @@ btnAbsOk.addEventListener("click", async () => {
   if (!person || !fromStr) { showToast("Bitte Person und Datum wählen", "err"); return; }
 
   // ISO-KW berechnen
-  function isoKw(date) {
-    const tmp = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
-    tmp.setUTCDate(tmp.getUTCDate() + 4 - (tmp.getUTCDay() || 7));
-    const yearStart = new Date(Date.UTC(tmp.getUTCFullYear(), 0, 1));
-    return Math.ceil((((tmp - yearStart) / 86400000) + 1) / 7);
-  }
+  function isoKw(date) { return kwAusDatum(date); }   // durchlaufende Woche
   const diMap    = { 1:0, 2:1, 3:2, 4:3, 5:4, 6:5, 0:null };
   const dayNames = ["Mo","Di","Mi","Do","Fr","Sa"];
 
@@ -3368,6 +3375,6 @@ window.addEventListener("load", () => {
 });
 </script>
 <!-- Planungs-Vorschläge: komplette Logik in static/vorschlag.js (nur aktiv mit VORSCHLAG_AKTIV=1) -->
-<script src="/static/vorschlag.js?v=3"></script>
+<script src="/static/vorschlag.js?v=4"></script>
 </body>
 </html>

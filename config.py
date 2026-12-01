@@ -23,7 +23,35 @@ SCHUL_AUSFALL: dict[str, set[int]] = {
 }
 
 # ---------------------------------------------------------------------------
-# Feiertage Hamburg 2026 (relevant für KW15–52)
+# Durchlaufende Wochennummer ("KW" intern)
+# ---------------------------------------------------------------------------
+# Intern zählt die App die Wochen ab KW 1/2026 einfach weiter:
+#   1–53  = KW 1–53 / 2026   (2026 hat 53 ISO-Wochen, KW 53 = 28.12.–03.01.)
+#   54–105 = KW 1–52 / 2027  (interne Nr. 54 = KW 1/2027 usw.)
+# So bleiben alle gespeicherten Einträge (overrides.json "45" usw.) gültig, und
+# Wechsel-Rhythmen (gerade/ungerade Woche) laufen über den Jahreswechsel
+# ohne Sprung weiter. Angezeigt wird immer die echte ISO-KW + Jahr.
+WOCHE1_MONTAG = date(2025, 12, 29)      # Montag der KW 1/2026
+KW_ERSTE, KW_LETZTE = 17, 105           # planbar: KW 17/2026 … KW 52/2027
+
+
+def kw_montag(kw: int) -> date:
+    from datetime import timedelta
+    return WOCHE1_MONTAG + timedelta(weeks=kw - 1)
+
+
+def kw_aus_datum(d: date) -> int:
+    return (d - WOCHE1_MONTAG).days // 7 + 1
+
+
+def kw_anzeige(kw: int) -> tuple[int, int]:
+    """(ISO-KW, Jahr) für die Anzeige, z.B. 54 → (1, 2027)."""
+    iso = kw_montag(kw).isocalendar()
+    return iso[1], iso[0]
+
+
+# ---------------------------------------------------------------------------
+# Feiertage Hamburg 2026 + 2027
 # ---------------------------------------------------------------------------
 FEIERTAGE_HH_2026: set[date] = {
     date(2026, 4, 6),   # Ostermontag      → KW15 Mo
@@ -33,6 +61,17 @@ FEIERTAGE_HH_2026: set[date] = {
     date(2026, 10, 3),  # Tag d. Dt. Einheit → KW40 Sa
     date(2026, 12, 25), # 1. Weihnachtstag → KW52 Fr
     date(2026, 12, 26), # 2. Weihnachtstag → KW52 Sa
+    # ── 2027 ──
+    date(2027, 1, 1),   # Neujahr           → KW53/2026 Fr
+    date(2027, 3, 26),  # Karfreitag
+    date(2027, 3, 29),  # Ostermontag
+    date(2027, 5, 1),   # Tag der Arbeit (Sa)
+    date(2027, 5, 6),   # Christi Himmelfahrt
+    date(2027, 5, 17),  # Pfingstmontag
+    date(2027, 10, 3),  # Tag d. Dt. Einheit (So)
+    date(2027, 10, 31), # Reformationstag (So)
+    date(2027, 12, 25), # 1. Weihnachtstag (Sa)
+    date(2027, 12, 26), # 2. Weihnachtstag (So)
 }
 
 # ---------------------------------------------------------------------------
