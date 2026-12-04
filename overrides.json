@@ -2135,7 +2135,8 @@
     "Nina": {
       "3": "FD: Behandlung",
       "0": "SD: Behandlung ab 15:00 Uhr",
-      "2": "SD: Behandlung"
+      "2": "SD: Behandlung",
+      "1": "FD: Behandlung"
     },
     "Emilia": {
       "1": "Frei",
