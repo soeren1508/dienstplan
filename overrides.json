@@ -2048,7 +2048,11 @@
   },
   "51": {
     "Deborah": {
-      "4": "–"
+      "4": "–",
+      "0": "SD: Assistenz Ulf",
+      "1": "SD: Assistenz Ulf",
+      "2": "SD: Anmeldung",
+      "3": "SD: Assistenz Wilke"
     },
     "Molly": {
       "0": "Urlaub",
@@ -2059,10 +2063,16 @@
     },
     "Nicolas": {
       "4": "FD: Behandlung bis 15 Uhr",
-      "5": "Dienst"
+      "5": "Dienst",
+      "0": "SD: Anmeldung",
+      "2": "FD: Assistenz Lisa",
+      "3": "SD: Anmeldung"
     },
     "Imke": {
-      "5": "–"
+      "5": "–",
+      "0": "FD: Assistenz Wilke",
+      "1": "FD: Assistenz Florian",
+      "2": "FD: Assistenz Wilke"
     },
     "Lisa": {
       "5": "–"
@@ -2079,19 +2089,51 @@
     },
     "Matthias": {
       "3": "Schule ab 15:30 Uhr",
-      "4": "Schule"
+      "4": "Schule",
+      "0": "FD: Assistenz Ulf",
+      "1": "FD: Assistenz Ulf",
+      "2": "FD: Assistenz Ulf"
     },
     "Emilia": {
-      "4": "Frei"
+      "4": "Frei",
+      "0": "SD: Assistenz Florian",
+      "1": "SD: Behandlung",
+      "2": "SD: Assistenz Florian",
+      "3": "FD: Behandlung"
     },
     "Nina": {
-      "4": "Frei"
+      "4": "Frei",
+      "0": "FD: Assistenz Lisa",
+      "1": "FD: Assistenz Lisa",
+      "2": "SD: Assistenz Ulf",
+      "3": "FD: Assistenz Lisa"
     },
     "Hanne": {
       "0": "SD 11-19",
       "2": "SD 11-19",
       "1": "FD 09-17",
       "3": "FD 09-17 Uhr"
+    },
+    "Kristin": {
+      "0": "Krank",
+      "1": "Krank",
+      "2": "Krank",
+      "3": "Krank",
+      "4": "Krank"
+    },
+    "Nadine": {
+      "0": "FD: Anmeldung",
+      "1": "FD: Anmeldung",
+      "2": "FD: Anmeldung",
+      "3": "SD: Assistenz Lisa",
+      "4": "FD: Anmeldung"
+    },
+    "Pauline": {
+      "0": "SD: Assistenz Lisa",
+      "1": "SD: Assistenz Wilke",
+      "2": "Schule",
+      "3": "FD: Assistenz Florian",
+      "4": "FD: Assistenz Wilke"
     }
   },
   "50": {
