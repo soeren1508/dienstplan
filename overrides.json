@@ -2323,22 +2323,62 @@
   "52": {
     "Molly": {
       "2": "Urlaub",
-      "3": "Urlaub"
+      "3": "Urlaub",
+      "0": "FD: Assistenz Lisa",
+      "1": "SD: Assistenz Ulf"
     },
     "Hanne": {
       "3": "Urlaub"
     },
     "Nina": {
-      "3": "Urlaub"
+      "3": "Urlaub",
+      "0": "SD: Assistenz Ulf",
+      "1": "FD: Assistenz Lisa",
+      "2": "FD: Assistenz Ulf"
     },
     "Emilia": {
-      "3": "Urlaub"
+      "3": "Urlaub",
+      "0": "SD: Assistenz Florian",
+      "1": "SD: Behandlung",
+      "2": "SD: Assistenz Florian"
     },
     "Matthias": {
-      "3": "Urlaub"
+      "3": "Urlaub",
+      "0": "FD: Assistenz Ulf",
+      "1": "FD: Assistenz Ulf",
+      "2": "SD: Assistenz Ulf"
     },
     "Pauline": {
-      "3": "Urlaub"
+      "3": "Urlaub",
+      "0": "SD: Assistenz Lisa",
+      "1": "SD: Assistenz Wilke",
+      "2": "FD: Assistenz Lisa"
+    },
+    "Kristin": {
+      "0": "Krank",
+      "1": "Krank",
+      "2": "Krank",
+      "3": "Krank"
+    },
+    "Imke": {
+      "0": "FD: Assistenz Wilke",
+      "1": "FD: Assistenz Florian",
+      "2": "FD: Assistenz Wilke"
+    },
+    "Nadine": {
+      "0": "FD: Anmeldung",
+      "2": "FD: Anmeldung"
+    },
+    "Nicolas": {
+      "0": "SD: Anmeldung",
+      "2": "SD: Anmeldung",
+      "3": "SD: Anmeldung"
+    },
+    "Alyssa": {
+      "0": "Krank",
+      "1": "Krank",
+      "2": "Krank",
+      "3": "Krank"
     }
   },
   "55": {
