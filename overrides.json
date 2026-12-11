@@ -2050,7 +2050,7 @@
     "Deborah": {
       "4": "–",
       "0": "SD: Assistenz Ulf",
-      "1": "SD: Assistenz Ulf",
+      "1": "SD: Anmeldung",
       "2": "SD: Anmeldung",
       "3": "SD: Assistenz Wilke"
     },
@@ -2066,7 +2066,8 @@
       "5": "Dienst",
       "0": "SD: Anmeldung",
       "2": "FD: Assistenz Lisa",
-      "3": "SD: Anmeldung"
+      "3": "SD: Anmeldung",
+      "1": "SD: Assistenz Ulf"
     },
     "Imke": {
       "5": "–",
