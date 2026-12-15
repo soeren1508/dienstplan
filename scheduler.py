@@ -11,6 +11,7 @@ from config import (
     PERSONAL_EXIT, PRUEFUNGSTAGE, VACATION_OVERRIDES,
     ALL_PERSONS, ARZTE, TFAS, DAYS,
     NINA_JULI_KWS, NINA_JULI_MUSTER_DI_DO, NINA_JULI_MUSTER_FR,
+    HANNE_START, HANNE_MUSTER,
 )
 
 
@@ -96,6 +97,13 @@ def generate_week(kw_num, vacations, auffl, krank=None):
                 s("Nina", di, NINA_JULI_MUSTER_DI_DO)
         if free("Nina", 4) and not pa("Nina", 4):   # Fr
             s("Nina", 4, NINA_JULI_MUSTER_FR)
+
+    # ── 1d) Hanne festes Wochenmuster (Mo+Mi 11–19, Di+Do 09–17, Fr frei);
+    # manuelle Overrides werden später drübergelegt und haben Vorrang ──────
+    for di in range(5):
+        if (dates[di] >= HANNE_START and HANNE_MUSTER[di] != "–"
+                and free("Hanne", di) and not pa("Hanne", di)):
+            s("Hanne", di, HANNE_MUSTER[di])
 
     # ── 2) Personal-Exits ───────────────────────────────────────────────────
     for person, exit_kw in PERSONAL_EXIT.items():

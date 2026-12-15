@@ -86,6 +86,12 @@ ARZT_PATTERNS = {
     "Lisa":    ["OP Ganztag",  "FD (09–16)",  "09–12 Uhr",   "OP Ganztag", "SD (12–19)",  "–"],
 }
 
+# Hanne (Tierärztin): festes Wochenmuster ab KW 51/2026, solange kein manueller
+# Eintrag vorliegt (manuelle Overrides haben Vorrang). Freitags immer frei.
+# Schreibweise wie bei Nicolas: "SD (11–19)" / "FD (09–17)".
+HANNE_START  = date(2026, 12, 14)
+HANNE_MUSTER = ["SD (11–19)", "FD (09–17)", "SD (11–19)", "FD (09–17)", "–", "–"]
+
 # ---------------------------------------------------------------------------
 # Personalzeitlinie
 # ---------------------------------------------------------------------------

@@ -39,7 +39,7 @@ _TFA_ANZEIGE = {p for p in TFAS + TFAS_MANUAL if p not in TFAS_DISPLAY_ALS_AZUBI
 def _gruppe(p: str) -> str:
     return "T" if p in _TFA_ANZEIGE else "A"
 
-AERZTE_HILFE = ("Ulf", "Lisa", "Wilke", "Florian")
+AERZTE_HILFE = ("Ulf", "Lisa", "Wilke", "Florian", "Hanne")
 
 STRAFE = {
     "anmeldung_fehlt": 1000, "anmeldung_doppelt": 500,

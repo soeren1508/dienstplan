@@ -24,7 +24,7 @@ from typing import Callable
 from config import TFAS, TFAS_MANUAL, AZUBIS
 
 # Alle, die Pflichtrollen (Anmeldung, Assistenz) besetzen können.
-# Hanne (Ärztin, läuft mit Florian mit) nicht.
+# Ärztinnen/Ärzte (auch Hanne) werden nicht verplant – ihre Zeiten sind Eingabe.
 PLANBAR = TFAS + TFAS_MANUAL + AZUBIS
 from .woche import Woche
 from .zellen import parse
@@ -230,7 +230,7 @@ def arzt_schichten(wert) -> set[str]:
        gewicht=20)
 def _arzt_helfer(w: Woche):
     v = []
-    for arzt in ("Wilke", "Florian", "Lisa"):   # Ulf: eigene Pflichtregel; Hanne läuft mit Florian
+    for arzt in ("Wilke", "Florian", "Lisa", "Hanne"):   # Ulf: eigene Pflichtregel
         for di in werktage(w):
             for sch in sorted(arzt_schichten(w.plan.get(arzt, ["–"] * 6)[di])):
                 hat = [p for p, z in tfa_zellen(w, di).items()

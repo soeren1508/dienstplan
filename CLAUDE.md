@@ -27,7 +27,8 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
 - Vor `git push` immer `git pull --rebase origin main` (die App committet laufend).
 
 ## Personen (Stand Okt 2026)
-- Ärzte: Ulf, Wilke, Florian, Lisa (auto); Hanne (nur manuell)
+- Ärzte: Ulf, Wilke, Florian, Lisa (auto); Hanne (festes Muster ab 14.12.2026: Mo+Mi SD 11–19, Di+Do FD 09–17,
+  Fr frei – `HANNE_MUSTER` in config.py); Schnellauswahl hat „Assistenz Hanne“
 - TFAs: Kristin, Deborah, Imke, Nadine, Nicolas, Alyssa (auto); Nina (manuell, Juli-Muster); Emilia (neu Nov 2026, nur manuell)
 - Azubis (Anzeige): Molly, Matthias, Pauline (Pauline wird intern wie TFA geplant, `TFAS_DISPLAY_ALS_AZUBI`)
 - Nicolette (Empfang) ist seit Nov 2026 ausgeschieden und entfernt; Ronja ebenso.

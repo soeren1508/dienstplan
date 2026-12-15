@@ -12,7 +12,7 @@ AUTOMATISCH = [p for p in TFAS + TFAS_MANUAL + AZUBIS if p not in ("Alyssa", "Kr
 
 # Werden NICHT verplant – ihre Zellen bleiben, wie sie sind (Eingabe für den Planer)
 NICHT_AUTOMATISCH = {
-    "Hanne":     "läuft zurzeit mit Florian mit, nur manuell",
+    "Hanne":     "Tierärztin, festes Muster (Mo+Mi 11–19, Di+Do 09–17, Fr frei), siehe config.HANNE_MUSTER",
     "Alyssa":    "langzeitkrank, fällt länger aus",
     "Kristin":   "krankgeschrieben (voraussichtlich bis ca. Anfang Dezember), bleibt als Krank im Plan",
 }

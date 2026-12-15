@@ -17,7 +17,7 @@ Status: ✅ bestätigt · ❓ offen · ✏️ aus den Daten abgeleitet, noch nic
 | Person | Regel | Status |
 |---|---|---|
 | Nicolette | ausgeschieden (Nov 2026), aus dem Plan entfernt | ✅ |
-| Hanne | wird nicht automatisch verplant (läuft mit Florian mit) | ✅ |
+| Hanne | festes Muster ab KW 51/2026: Mo+Mi 11–19 (SD), Di+Do 09–17 (FD), Fr frei; bekommt wie die anderen Ärzte eine Assistenz („Assistenz Hanne“), wenn möglich | ✅ 15.12. |
 | Nina | wird ganz normal verplant; **freitags nie** | ✅ |
 | Deborah | gerade KW Frühdienst, ungerade KW Spätdienst; gerade KW freitags frei | ✅ |
 | Alyssa | langzeitkrank, fällt länger aus → nicht verplanen | ✅ |
@@ -56,7 +56,7 @@ Reihenfolge = erste Wahl zuerst. Steht in `planner/einstellungen.py` und ist dor
 **Assistenz Wilke:** FD Imke › Matthias › Molly; SD Pauline › Molly
 
 **`jeder_arzt_helfer`** ✅ (Wunsch, hohes Gewicht): Wenn genug Leute da sind, bekommt **jeder Arzt in jeder
-Schicht, in der er arbeitet, eine Assistenz** (Wilke, Florian, Lisa; Ulf ist ohnehin Pflicht; Hanne läuft mit Florian).
+Schicht, in der er arbeitet, eine Assistenz** (Wilke, Florian, Lisa, Hanne; Ulf ist ohnehin Pflicht).
 Schicht des Arztes aus seiner Zelle: „FD …“/„09–12“ = FD, „SD …“ = SD, „09:00–17:00“/„OP Ganztag“ = beide.
 In KW 36–46 war das 69× nicht möglich – deshalb Wunsch, nicht Pflicht.
 
