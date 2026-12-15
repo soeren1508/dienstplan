@@ -11,7 +11,7 @@ from config import (
     PERSONAL_EXIT, PRUEFUNGSTAGE, VACATION_OVERRIDES,
     ALL_PERSONS, ARZTE, TFAS, DAYS,
     NINA_JULI_KWS, NINA_JULI_MUSTER_DI_DO, NINA_JULI_MUSTER_FR,
-    HANNE_START, HANNE_MUSTER,
+    HANNE_START, HANNE_MUSTER, PRAXIS_GESCHLOSSEN,
 )
 
 
@@ -78,7 +78,7 @@ def generate_week(kw_num, vacations, auffl, krank=None):
     for p in ALL_PERSONS:
         for di in range(6):
             if is_feiertag(di, dates):
-                s(p, di, "Feiertag")
+                s(p, di, "Geschlossen" if dates[di] in PRAXIS_GESCHLOSSEN else "Feiertag")
             elif is_vacation(p, di, vacations, dates):
                 s(p, di, "Urlaub")
             elif is_krank(p, di, krank, dates):

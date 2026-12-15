@@ -27,8 +27,8 @@ LANGZEIT_KRANK = {
 # Rollen, die jemand (noch) nicht übernehmen darf. Schlüssel wie in regeln._rolle_key():
 #   "Anmeldung", "Assistenz Ulf", "Assistenz Lisa", "Assistenz Wilke", "Assistenz Florian", "Springer"
 KANN_NICHT = {
-    "Emilia":  {"Anmeldung", "Assistenz Ulf"},   # neu: OP + Behandlung ja, Ulf + Empfang noch nicht
-    "Pauline": {"Anmeldung", "Assistenz Ulf"},   # Behandlung, OP, Lisa ja
+    "Emilia":  {"Anmeldung"},                    # seit 15.12.: auch Sono bei Ulf; Anmeldung noch nicht
+    "Pauline": {"Anmeldung", "Assistenz Ulf"},   # Behandlung, OP, Lisa ja; Sono bei Ulf noch nicht
 }
 
 # Emilia: jede Woche 1 Tag frei, im Wechsel Freitag / anderer Tag.
@@ -94,6 +94,8 @@ SCHREIBWEISE = {
 # Nicolas manuell geplanten Wochen KW 36–46. Reihenfolge = Priorität.
 # Deborah wird nur in ihrer Paritätsschicht eingesetzt (s.o.).
 # ---------------------------------------------------------------------------
+# ⚠ Seit 15.12.2026 NICHT mehr genutzt: Sono-Assistenz bei Ulf wird FAIR rotiert
+# (siehe ULF_FAIR_WOCHEN / loeser.py). Liste bleibt nur zur Dokumentation.
 ULF_ASSISTENZ = {
     # di: {"FD": [...], "SD": [...]}
     0: {"FD": ["Matthias", "Deborah", "Molly"],          "SD": ["Nina", "Deborah", "Matthias"]},
@@ -102,6 +104,11 @@ ULF_ASSISTENZ = {
     3: {"FD": ["Imke", "Nadine"],                        "SD": ["Deborah", "Nadine"]},
     4: {"FD": ["Imke", "Nadine"],                        "SD": ["Deborah", "Nadine"]},
 }
+# Faire Rotation Sono-Assistenz Ulf: alle Helfer außer KANN_NICHT (Pauline).
+# Wer in den letzten ULF_FAIR_WOCHEN (laut angezeigtem Plan) am seltensten bei Ulf
+# war, kommt zuerst dran; innerhalb der Woche zählt jeder geplante Tag mit.
+ULF_FAIR_WOCHEN = 8
+
 ANMELDUNG = {
     "FD": ["Nadine", "Nicolas", "Imke", "Deborah", "Nina"],
     "SD": ["Nicolas", "Nadine", "Imke", "Deborah", "Nina"],

@@ -22,7 +22,7 @@ Status: ✅ bestätigt · ❓ offen · ✏️ aus den Daten abgeleitet, noch nic
 | Deborah | gerade KW Frühdienst, ungerade KW Spätdienst; gerade KW freitags frei | ✅ |
 | Alyssa | langzeitkrank, fällt länger aus → nicht verplanen | ✅ |
 | Kristin | krankgeschrieben (voraussichtlich bis ca. Anfang Dezember), bleibt als „Krank“ im Plan | ✅ |
-| Emilia | wird normal verplant (Behandlung, OP, Assistenz Lisa/Wilke/Florian); **noch nicht** Anmeldung, **noch nicht** bei Ulf | ✅ 05.11. |
+| Emilia | wird normal verplant, seit 15.12. auch Sono bei Ulf; **noch nicht** Anmeldung | ✅ 15.12. |
 | Emilia | jede Woche 1 Tag frei: **ungerade KW Freitag** ✅ (KW 45 = Fr 06.11.), gerade KW fester anderer Tag ❓ | ⏳ |
 | Pauline | **nie** Anmeldung, **nie** bei Ulf; Behandlung, OP und Lisa ja | ✅ 05.11. |
 | Molly, Matthias, Pauline | werden verplant, auch allein in Assistenz-Rollen (so in der Praxis) | ✏️ |
@@ -62,6 +62,15 @@ In KW 36–46 war das 69× nicht möglich – deshalb Wunsch, nicht Pflicht.
 
 Reihenfolge der Wichtigkeit beim Verteilen: 1. Anmeldung FD+SD → 2. Ulf FD+SD → 3. OP-Ärzte →
 4. übrige Ärzte je Schicht → 5. Behandlung/Springer, FD/SD ausgeglichen (`balance_fd_sd`).
+
+## C2. Faire Rotationen (15.12.2026) ✅
+- **Sono bei Ulf:** alle Helfer außer Pauline, fair rotiert. Wer in den letzten 8 Wochen (laut Plan)
+  am seltensten bei Ulf war, kommt zuerst dran; jeder geplante Tag der Woche zählt sofort mit.
+  Umgesetzt im Planer („🤖 Woche planen“), feste Vorlieben-Liste für Ulf entfällt.
+- **Samstag:** 1 Tierarzt (Florian, Lisa, Wilke) + 1 TFA (Imke, Nadine, Nicolas, Nina, Emilia;
+  nicht Deborah, nicht Pauline; Kristin/Alyssa erst wieder, wenn gesund). Feste faire Reihenfolge
+  ab KW 1/2027 → Arzt alle 3, TFA alle 5 Wochen. Geschlossen: 26.12.26, 2.1.27, 1.5.27, 25.12.27, 1.1.28.
+  Erzeugt mit `python -m planner.samstag --schreiben` (Block SAMSTAG_FAIR in config.py).
 
 ## D. Schule der Azubis (aus dem Plan KW 32–47)
 - Pauline: **Mittwoch** Schule (ganztägig) ✅.

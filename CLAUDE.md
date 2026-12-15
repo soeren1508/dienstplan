@@ -17,7 +17,10 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
 - `overrides.json`-Schlüssel sind diese internen Nummern ("54" = KW 1/2027). Alte Einträge unverändert gültig.
 - Gerade/ungerade (Deborah, Schul-Rhythmus, Emilia) läuft durchlaufend weiter → nach KW 53/2026 kippt die
   Zuordnung zur ISO-KW (KW 1/2027 = intern 54 = „gerade“).
-- Für 2027 fehlen noch: Urlaubsplanung 2027 (Excel), Samstags-Rotation (`SA_ARZT`/`SA_TFA`), Schulferien 2027.
+- Für 2027 fehlen noch: Urlaubsplanung 2027 (Excel), Schulferien 2027.
+- Samstage ab KW 1/2027: faire feste Rotation (Block SAMSTAG_FAIR in config.py, erzeugt mit
+  `python -m planner.samstag --schreiben`; nach Personaländerung neu erzeugen). Geschlossene Tage: `PRAXIS_GESCHLOSSEN`.
+- Sono bei Ulf: faire Rotation im Planer (`ulf_historie`, alle außer Pauline).
 
 ## Daten und Persistenz
 - `overrides.json`, `vacation_overrides.json`, `overtime_rotation.json`, `dismissed_issues.json`

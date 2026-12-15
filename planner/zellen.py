@@ -18,6 +18,7 @@ LEER = {"–", "-", "", "FREI_SCHUTZ"}
 # Schlüsselwörter → Abwesenheitsgrund (Reihenfolge = Priorität beim Erkennen)
 ABWESEND = [
     ("Feiertag", "Feiertag"),
+    ("Geschlossen", "Feiertag"),
     ("Urlaub", "Urlaub"),
     ("Krank", "Krank"),
     ("Frei", "Frei"),

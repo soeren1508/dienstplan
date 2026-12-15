@@ -44,7 +44,7 @@ AERZTE_HILFE = ("Ulf", "Lisa", "Wilke", "Florian", "Hanne")
 STRAFE = {
     "anmeldung_fehlt": 1000, "anmeldung_doppelt": 500,
     "ulf_fehlt": 800, "op_fehlt": 700, "arzt_fehlt": 100,
-    "balance": 10, "balance_alle": 4, "praeferenz": 3,
+    "balance": 10, "balance_alle": 4, "praeferenz": 3, "ulf_fair": 12,
 }
 
 
@@ -60,6 +60,12 @@ class LoeserPlaner(Planer):
     def plane(self, w: Woche) -> dict[str, list[str]]:
         plan = {p: list(w.plan.get(p, ["–"] * 6)) for p in ALL_PERSONS}
         fest = feste_zellen(w)
+        # Faire Sono-Rotation bei Ulf: Historie + feste (manuelle) Ulf-Tage dieser Woche
+        self._ulf = dict(w.ulf_historie)
+        for p, di in fest:
+            z = parse(plan.get(p, ["–"] * 6)[di])
+            if z.arbeitet and z.rolle == "Assistenz" and z.arzt == "Ulf":
+                self._ulf[p] = self._ulf.get(p, 0) + 1
         for di in range(5):
             if w.feiertag(di):
                 continue
@@ -146,9 +152,14 @@ class LoeserPlaner(Planer):
                 return False
             return r not in E.KANN_NICHT.get(p, set())
 
+        ulf_max = max([self._ulf.get(p, 0) for p, _ in leute] + [0])
+
         def bonus(i, platz):
-            liste = self._vorliebe(di, platz[0], platz[1])
             p = leute[i][0]
+            if platz[1] == "Assistenz Ulf":
+                # fair: wer seltener bei Ulf war, bekommt mehr Bonus
+                return STRAFE["ulf_fair"] * (ulf_max - self._ulf.get(p, 0) + 1)
+            liste = self._vorliebe(di, platz[0], platz[1])
             return STRAFE["praeferenz"] * (len(liste) - liste.index(p)) if p in liste else 0
 
         def rest_strafe(maske, z):
@@ -207,6 +218,8 @@ class LoeserPlaner(Planer):
                 continue
             p, st = leute[i]
             plan[p][di] = _wert(platz[0], platz[1], "ab 15:30 (Schule)" if st == "ab1530" else "")
+            if platz[1] == "Assistenz Ulf":
+                self._ulf[p] = self._ulf.get(p, 0) + 1
             maske |= 1 << i
             z[(0 if _gruppe(p) == "T" else 2) + (0 if platz[0] == "FD" else 1)] += 1
         _, ins_fd = rest_strafe(maske, tuple(z))

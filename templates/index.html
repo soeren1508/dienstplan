@@ -1851,7 +1851,7 @@ function cellClass(val, person) {
   // Abwesend / Sonstiges
   if (v === "Urlaub")                          return "c-urlaub";
   if (v === "Krank")                           return "c-krank";
-  if (v === "Feiertag")                        return "c-feiertag";
+  if (v === "Feiertag" || v === "Geschlossen") return "c-feiertag";
   // Azubis, die nach der Schule noch kommen ("Schule ab 15:30", "Schule 15:30 bei Lisa",
   // "Schule ab 13:30 bis 18:00 Uhr") arbeiten im Spätdienst → Spätdienst-Farbe
   if (/^Schule\b/i.test(v) && /\d{1,2}[:.]\d{2}/.test(v)) return "c-sd";

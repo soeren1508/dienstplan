@@ -39,8 +39,9 @@ def register(app, *, require_auth, load_overrides, save_overrides, plan_for_kw,
         ov = load_overrides()
         gesperrt = {p: {int(di): v for di, v in d.items()}
                     for p, d in ov.get(str(kw), {}).items() if p in ALL_PERSONS}
+        from .woche import ulf_historie
         return Woche(kw, week_dates(kw), plan_for_kw(kw, ov), gesperrt,
-                     get_vac(), get_krank())
+                     get_vac(), get_krank(), ulf_historie(lambda k: plan_for_kw(k, ov), kw))
 
     def _kurz(b):
         return {

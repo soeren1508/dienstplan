@@ -72,7 +72,15 @@ FEIERTAGE_HH_2026: set[date] = {
     date(2027, 10, 31), # Reformationstag (So)
     date(2027, 12, 25), # 1. Weihnachtstag (Sa)
     date(2027, 12, 26), # 2. Weihnachtstag (So)
+    date(2028, 1, 1),   # Neujahr 2028 (Sa, KW 52/2027)
 }
+
+# Tage, an denen die Praxis geschlossen ist (kein Feiertag). Werden wie
+# Feiertage behandelt (niemand wird geplant), aber als "Geschlossen" angezeigt.
+PRAXIS_GESCHLOSSEN: set[date] = {
+    date(2027, 1, 2),   # Sa nach Neujahr
+}
+FEIERTAGE_HH_2026 |= PRAXIS_GESCHLOSSEN
 
 # ---------------------------------------------------------------------------
 # Arzt-Basismuster (wenn anwesend, kein Urlaub/Feiertag)
@@ -181,6 +189,32 @@ SA_TFA: dict[int, str | None] = {
     45: "Imke",    46: "Nadine",  47: "Nicolas", 48: None,
     49: None,      50: "Kristin", 51: "Imke",    52: None,
 }
+
+# >>> SAMSTAG_FAIR (erzeugt mit `python -m planner.samstag --schreiben`, nicht von Hand ändern)
+# Faire Rotation ab KW 52/2026 (intern 54 = KW 1/2027). None = geschlossen/niemand.
+SA_ARZT.update({
+    52: None, 53: None, 54: 'Florian', 55: 'Lisa', 56: 'Wilke', 57: 'Florian',
+    58: 'Lisa', 59: 'Wilke', 60: 'Florian', 61: 'Lisa', 62: 'Wilke', 63: 'Florian',
+    64: 'Lisa', 65: 'Wilke', 66: 'Florian', 67: 'Lisa', 68: 'Wilke', 69: 'Florian',
+    70: None, 71: 'Lisa', 72: 'Wilke', 73: 'Florian', 74: 'Lisa', 75: 'Wilke',
+    76: 'Florian', 77: 'Lisa', 78: 'Wilke', 79: 'Florian', 80: 'Lisa', 81: 'Wilke',
+    82: 'Florian', 83: 'Lisa', 84: 'Wilke', 85: 'Florian', 86: 'Lisa', 87: 'Wilke',
+    88: 'Florian', 89: 'Lisa', 90: 'Wilke', 91: 'Florian', 92: 'Lisa', 93: 'Wilke',
+    94: 'Florian', 95: 'Lisa', 96: 'Wilke', 97: 'Florian', 98: 'Lisa', 99: 'Wilke',
+    100: 'Florian', 101: 'Lisa', 102: 'Wilke', 103: 'Florian', 104: None, 105: None,
+})
+SA_TFA.update({
+    52: None, 53: None, 54: 'Emilia', 55: 'Nadine', 56: 'Nina', 57: 'Imke',
+    58: 'Nicolas', 59: 'Emilia', 60: 'Nadine', 61: 'Nina', 62: 'Imke', 63: 'Nicolas',
+    64: 'Emilia', 65: 'Nadine', 66: 'Nina', 67: 'Imke', 68: 'Nicolas', 69: 'Emilia',
+    70: None, 71: 'Nadine', 72: 'Nina', 73: 'Imke', 74: 'Nicolas', 75: 'Emilia',
+    76: 'Nadine', 77: 'Nina', 78: 'Imke', 79: 'Nicolas', 80: 'Emilia', 81: 'Nadine',
+    82: 'Nina', 83: 'Imke', 84: 'Nicolas', 85: 'Emilia', 86: 'Nadine', 87: 'Nina',
+    88: 'Imke', 89: 'Nicolas', 90: 'Emilia', 91: 'Nadine', 92: 'Nina', 93: 'Imke',
+    94: 'Nicolas', 95: 'Emilia', 96: 'Nadine', 97: 'Nina', 98: 'Imke', 99: 'Nicolas',
+    100: 'Emilia', 101: 'Nadine', 102: 'Nina', 103: 'Imke', 104: None, 105: None,
+})
+# <<< SAMSTAG_FAIR
 
 # ---------------------------------------------------------------------------
 # ECVO Congress (Florian)

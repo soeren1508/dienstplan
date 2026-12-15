@@ -93,7 +93,7 @@ def nur_eingaben(w: Woche, personen) -> Woche:
         for di in range(6):
             if not parse(plan[p][di]).abwesend:
                 plan[p][di] = "–"
-    return Woche(w.kw, w.dates, plan, eing, w.urlaub, w.krank)
+    return Woche(w.kw, w.dates, plan, eing, w.urlaub, w.krank, w.ulf_historie)
 
 
 # Neuer Planer (am Dateiende importiert, um Zirkelbezug zu vermeiden)

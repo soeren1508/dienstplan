@@ -30,6 +30,8 @@ class Woche:
     gesperrt: dict[str, dict[int, str]] = field(default_factory=dict)
     urlaub: dict[str, set] = field(default_factory=dict)
     krank: dict[str, set] = field(default_factory=dict)
+    # Wie oft war wer in den letzten Wochen bei Ulf (Sono)? Für die faire Rotation.
+    ulf_historie: dict[str, int] = field(default_factory=dict)
 
     @property
     def gerade(self) -> bool:
@@ -39,7 +41,8 @@ class Woche:
         return self.dates[di] in FEIERTAGE_HH_2026
 
     def kopie_mit(self, plan: dict[str, list[str]]) -> "Woche":
-        return Woche(self.kw, self.dates, plan, self.gesperrt, self.urlaub, self.krank)
+        return Woche(self.kw, self.dates, plan, self.gesperrt, self.urlaub, self.krank,
+                     self.ulf_historie)
 
 
 def _app():
@@ -50,6 +53,22 @@ def _app():
     with contextlib.redirect_stdout(io.StringIO()):
         import app  # noqa: WPS433
     return app
+
+
+def ulf_historie(plan_fuer_kw, kw: int, wochen: int | None = None) -> dict[str, int]:
+    """Zählt "Assistenz Ulf" im angezeigten Plan der letzten Wochen vor `kw`
+    (plan_fuer_kw(k) -> {person: [6 Werte]}, also Basis + manuelle Einträge –
+    genau das, was nach dem Übernehmen eines Vorschlags im Plan steht)."""
+    from .einstellungen import ULF_FAIR_WOCHEN
+    from .zellen import parse
+    n = {}
+    for k in range(kw - (wochen or ULF_FAIR_WOCHEN), kw):
+        for p, tage in plan_fuer_kw(k).items():
+            for v in tage[:5]:
+                z = parse(v)
+                if z.arbeitet and z.rolle == "Assistenz" and z.arzt == "Ulf":
+                    n[p] = n.get(p, 0) + 1
+    return n
 
 
 def lade_ist_wochen(kws) -> dict[int, Woche]:
@@ -67,6 +86,7 @@ def lade_ist_wochen(kws) -> dict[int, Woche]:
         wochen[kw] = Woche(
             kw=kw, dates=week_dates(kw), plan=app._plan_for_kw(kw, overrides),
             gesperrt=gesperrt, urlaub=urlaub, krank=krank,
+            ulf_historie=ulf_historie(lambda k: app._plan_for_kw(k, overrides), kw),
         )
     return wochen
 
