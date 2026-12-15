@@ -27,7 +27,8 @@ from .einstellungen import LANGZEIT_KRANK
 from .woche import lade_ist_wochen
 from .zellen import parse
 
-SA_AERZTE = ["Florian", "Lisa", "Wilke"]
+SA_AERZTE = ["Florian", "Lisa", "Wilke"]   # Ulf und Hanne machen keine Samstage (15.12.2026)
+# Molly und Matthias vorerst nicht automatisch (plant Nicolas von Hand)
 # Deborah und Pauline machen keine Samstage; Langzeit-Kranke fallen automatisch raus
 SA_TFAS = [p for p in ["Imke", "Nadine", "Nicolas", "Nina", "Emilia", "Kristin", "Alyssa"]
            if p not in LANGZEIT_KRANK]

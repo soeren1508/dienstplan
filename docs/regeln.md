@@ -71,6 +71,8 @@ Reihenfolge der Wichtigkeit beim Verteilen: 1. Anmeldung FD+SD → 2. Ulf FD+SD 
   nicht Deborah, nicht Pauline; Kristin/Alyssa erst wieder, wenn gesund). Feste faire Reihenfolge
   ab KW 1/2027 → Arzt alle 3, TFA alle 5 Wochen. Geschlossen: 26.12.26, 2.1.27, 1.5.27, 25.12.27, 1.1.28.
   Erzeugt mit `python -m planner.samstag --schreiben` (Block SAMSTAG_FAIR in config.py).
+- **Keine Samstage** (bestätigt 15.12.): Ulf, Hanne; Molly und Matthias vorerst auch nicht
+  (plant Nicolas bei Bedarf von Hand).
 
 ## D. Schule der Azubis (aus dem Plan KW 32–47)
 - Pauline: **Mittwoch** Schule (ganztägig) ✅.
