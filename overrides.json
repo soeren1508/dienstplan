@@ -2685,7 +2685,7 @@
     "Molly": {
       "0": "FD: Assistenz Lisa",
       "1": "FD: Assistenz Lisa",
-      "2": "FD: Assistenz Lisa",
+      "2": "SD: Assistenz Hanne",
       "3": "Schule",
       "4": "SD: Assistenz Lisa || ab 15:30 (Schule)"
     },
@@ -2706,7 +2706,7 @@
     "Emilia": {
       "0": "SD: Assistenz Hanne",
       "1": "SD: Behandlung",
-      "2": "SD: Assistenz Hanne",
+      "2": "FD: Assistenz Lisa",
       "3": "SD: Assistenz Wilke",
       "4": "SD: Behandlung"
     }
