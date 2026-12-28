@@ -36,7 +36,7 @@ KANN_NICHT = {
 # Emilia: jede Woche 1 Tag frei, im Wechsel Freitag / anderer Tag.
 # ❓ Noch mit Emilia abzustimmen: welcher andere Tag, und in welcher KW-Parität Freitag.
 # Stand 05.11.: KW 45 (ungerade) hat sie Fr frei → ungerade KW = Freitag.
-EMILIA_FREI = {"gerade": None, "ungerade": 4}   # None = Tag noch offen (❓)
+EMILIA_FREI = {"gerade": 1, "ungerade": 4}   # abwechselnd: gerade Woche Di frei, ungerade Woche Fr frei
 
 # Feste freie Tage (di: 0=Mo … 4=Fr), getrennt nach gerader/ungerader KW
 FREIE_TAGE = {

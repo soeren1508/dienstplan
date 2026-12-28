@@ -23,7 +23,7 @@ Status: ✅ bestätigt · ❓ offen · ✏️ aus den Daten abgeleitet, noch nic
 | Alyssa | langzeitkrank, fällt länger aus → nicht verplanen | ✅ |
 | Kristin | krankgeschrieben (voraussichtlich bis ca. Anfang Dezember), bleibt als „Krank“ im Plan | ✅ |
 | Emilia | wird normal verplant, seit 15.12. auch Sono bei Ulf; **noch nicht** Anmeldung | ✅ 15.12. |
-| Emilia | jede Woche 1 Tag frei: **ungerade KW Freitag** ✅ (KW 45 = Fr 06.11.), gerade KW fester anderer Tag ❓ | ⏳ |
+| Emilia | jede Woche 1 Tag frei, abwechselnd: **ungerade KW Freitag**, **gerade KW Dienstag** ✅ (28.12.) | ✅ |
 | Pauline | **nie** Anmeldung, **nie** bei Ulf; Behandlung, OP und Lisa ja | ✅ 05.11. |
 | Molly, Matthias, Pauline | werden verplant, auch allein in Assistenz-Rollen (so in der Praxis) | ✏️ |
 | Ärzte | festes Muster + Samstagsrotation; Eingabe, nicht verplant | ✏️ |
