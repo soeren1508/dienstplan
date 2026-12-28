@@ -28,6 +28,9 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
 - Spätere Wochen sind leer, nur Urlaub/Krank/Feiertag/Geschlossen. Der alte Scheduler läuft nur noch als
   „Vorlage“ (`_vorlage_cache`) für den 🤖-Vorschlag.
 - 🤖 füllt NUR leere Zellen (`ist_leer()` in planner/planer.py); Übernehmen prüft das serverseitig nochmal.
+- Startet der Server, ohne den Stand von GitHub laden zu können, wird Speichern mit 503 verweigert
+  (`_SYNC_OK`), sonst würde ein veralteter Stand neuere Einträge überschreiben. Beim Beenden werden
+  ausstehende Pushes noch abgeschlossen (`_flush_pushes`, atexit).
 - „Reset“ (Woche löschen) und „Neu“ wurden entfernt, `/api/overrides/clear` antwortet 410.
 - Ursache des Vorfalls: Grundplan wurde bei jedem Neustart/Urlaubsänderung neu gerechnet (Kaskade über alle
   Folgewochen), und parallele GitHub-Pushes konnten sich gegenseitig verlieren (jetzt: Warteschlange pro Datei,

@@ -165,8 +165,20 @@ def _github_push(filename: str, content: str, message: str = "Auto-save"):
         _push_worker_aktiv.add(filename)
     threading.Thread(target=_push_worker, args=(filename,), daemon=True).start()
 
-def _sync_from_github():
-    """Beim Start: Overrides von GitHub laden (aktuellster Stand)."""
+_SYNC_OK = False   # True, sobald der aktuelle Stand von GitHub geladen ist
+
+
+def _sync_from_github() -> bool:
+    """Beim Start: Overrides von GitHub laden (aktuellster Stand).
+
+    Gelingt das nicht, bleibt _SYNC_OK False und Speichern wird verweigert
+    (siehe require_auth): sonst würde die nächste Änderung einen VERALTETEN
+    Stand hochladen und neuere manuelle Einträge auf GitHub überschreiben."""
+    global _SYNC_OK
+    if not GITHUB_TOKEN:
+        _SYNC_OK = True          # lokal ohne GitHub: lokale Dateien sind maßgeblich
+        return True
+    ok = True
     for path, filename in [
         (OVERRIDES_PATH,     "overrides.json"),
         (VAC_OVERRIDES_PATH, "vacation_overrides.json"),
@@ -181,6 +193,32 @@ def _sync_from_github():
                 print(f"[GitHub] {filename} geladen ✓")
             except Exception as e:
                 print(f"[GitHub] {filename} ungültig: {e}")
+                ok = False
+        elif filename == "overrides.json" or path.exists():
+            ok = False
+    _SYNC_OK = ok
+    return ok
+
+
+def _flush_pushes(timeout: float = 20.0):
+    """Beim Beenden (Render-Neustart/Deploy) noch ausstehende Pushes abschließen."""
+    import time
+    ende = time.time() + timeout
+    while time.time() < ende:
+        with _push_lock:
+            offen = bool(_push_pending) or bool(_push_worker_aktiv)
+            jobs = dict(_push_pending) if not _push_worker_aktiv else {}
+            if jobs:
+                _push_pending.clear()
+        if not offen:
+            return
+        for fn, job in jobs.items():
+            _github_put(fn, *job)
+        time.sleep(0.2)
+
+
+import atexit as _atexit  # noqa: E402
+_atexit.register(_flush_pushes)   # Gunicorn-Worker beenden sich bei SIGTERM über sys.exit
 
 app = Flask(__name__)
 CORS(app, supports_credentials=True)
@@ -218,6 +256,10 @@ def require_auth(f):
     def wrapper(*args, **kwargs):
         if not _is_authenticated():
             return jsonify({"ok": False, "error": "Nicht autorisiert"}), 403
+        if request.method == "POST" and not _SYNC_OK and not _sync_from_github():
+            # Stand von GitHub unbekannt → nicht speichern, sonst gehen Einträge verloren
+            return jsonify({"ok": False, "error": "Daten konnten nicht geladen werden – "
+                            "bitte in einer Minute erneut versuchen"}), 503
         return f(*args, **kwargs)
     return wrapper
 
