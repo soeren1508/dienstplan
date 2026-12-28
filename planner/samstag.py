@@ -23,7 +23,7 @@ import re
 from pathlib import Path
 
 from config import FEIERTAGE_HH_2026, KW_LETZTE
-from .einstellungen import LANGZEIT_KRANK
+from .einstellungen import LANGZEIT_KRANK, NUR_MANUELL
 from .woche import lade_ist_wochen
 from .zellen import parse
 
@@ -31,7 +31,7 @@ SA_AERZTE = ["Florian", "Lisa", "Wilke"]   # Ulf und Hanne machen keine Samstage
 # Molly und Matthias vorerst nicht automatisch (plant Nicolas von Hand)
 # Deborah und Pauline machen keine Samstage; Langzeit-Kranke fallen automatisch raus
 SA_TFAS = [p for p in ["Imke", "Nadine", "Nicolas", "Nina", "Emilia", "Kristin", "Alyssa"]
-           if p not in LANGZEIT_KRANK]
+           if p not in LANGZEIT_KRANK and p not in NUR_MANUELL]
 SA_ZAEHLEN_AB = 27        # nur für „wer hatte zuletzt“: Samstage seit KW 27/2026
 SA_START = 52             # ab hier wird neu verteilt (KW 52/2026)
 

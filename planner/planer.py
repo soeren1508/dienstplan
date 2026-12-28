@@ -74,9 +74,10 @@ def vorschlag(w: Woche, planer: str | None = None) -> dict:
     w2 = _mit_vorlage(w)
     roh = PLANER[planer or STANDARD].plane(w2)
     plan = {p: list(roh.get(p, w2.plan.get(p, ["–"] * 6))) for p in ALL_PERSONS}
+    from .einstellungen import NUR_MANUELL
     for p in ALL_PERSONS:
         for di in range(6):
-            if not ist_leer(w.plan[p][di]) or di in w.gesperrt.get(p, {}):
+            if p in NUR_MANUELL or not ist_leer(w.plan[p][di]) or di in w.gesperrt.get(p, {}):
                 plan[p][di] = w.plan[p][di]
     aenderungen = [
         {"person": p, "di": di, "alt": w.plan[p][di], "neu": plan[p][di]}

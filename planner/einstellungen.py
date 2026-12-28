@@ -14,13 +14,15 @@ AUTOMATISCH = [p for p in TFAS + TFAS_MANUAL + AZUBIS if p not in ("Alyssa", "Kr
 NICHT_AUTOMATISCH = {
     "Hanne":     "Tierärztin, festes Muster (Mo+Mi 11–19, Di+Do 09–17, Fr frei), siehe config.HANNE_MUSTER",
     "Alyssa":    "langzeitkrank, fällt länger aus",
-    "Kristin":   "krankgeschrieben (voraussichtlich bis ca. Anfang Dezember), bleibt als Krank im Plan",
+    "Kristin":   "plant Nicolas von Hand (Gespräche stehen an, ob/wie sie da ist) – Roboter lässt sie komplett leer",
 }
+
+# Personen, deren Zellen der Roboter NIE füllt (auch nicht mit "Krank" oder Samstag).
+NUR_MANUELL = {"Kristin"}
 
 # Längere Ausfälle: der Planer trägt in alle NICHT manuell geplanten Zellen
 # "Krank" ein (manuelle Einträge bleiben). Wert = letzter Tag oder None (offen).
 LANGZEIT_KRANK = {
-    "Kristin": None,   # voraussichtlich bis ca. Anfang Dezember
     "Alyssa":  None,
 }
 
