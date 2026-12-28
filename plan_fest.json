@@ -1,0 +1,5203 @@
+{
+ "_info": "Eingefrorener Grundplan (Stand 28.12.2026). Diese Wochen werden nie mehr automatisch neu berechnet. Manuelle Eintraege (overrides.json) liegen darueber.",
+ "17": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "FD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "18": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "Feiertag",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "Feiertag",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "Feiertag",
+   "Dienst"
+  ],
+  "Lisa": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "Feiertag",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "Feiertag",
+   "–"
+  ],
+  "Imke": [
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "Urlaub",
+   "Feiertag",
+   "–"
+  ],
+  "Nadine": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "Feiertag",
+   "–"
+  ],
+  "Nicolas": [
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Behandlung",
+   "Feiertag",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "Feiertag",
+   "Dienst"
+  ],
+  "Pauline": [
+   "SD: Behandlung",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "Feiertag",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "19": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Imke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP",
+   "Urlaub",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Pauline": [
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "20": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "Feiertag",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "Feiertag",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "Feiertag",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "Feiertag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "Feiertag",
+   "SD: Behandlung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "Feiertag",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "Feiertag",
+   "FD: Assistenz Wilke OP",
+   "Dienst"
+  ],
+  "Nadine": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag",
+   "Urlaub",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "Feiertag",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "Feiertag",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Pauline": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag",
+   "Urlaub",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "21": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "Urlaub",
+   "–"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "Urlaub",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "FD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "22": {
+  "Ulf": [
+   "Feiertag",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Feiertag",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "Feiertag",
+   "FD (09–14)",
+   "ECVO Congress",
+   "ECVO Congress",
+   "ECVO Congress",
+   "–"
+  ],
+  "Lisa": [
+   "Feiertag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Feiertag",
+   "SD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "Feiertag",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "Feiertag",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "Feiertag",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "Feiertag",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "Feiertag",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Pauline": [
+   "Feiertag",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "23": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "SD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "Urlaub",
+   "Abschlussprüfung",
+   "Abschlussprüfung",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Pauline": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SCHULE",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "24": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "Dienst"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "25": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "Dienst"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "26": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "Urlaub",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "27": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "FD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "Dienst"
+  ],
+  "Nicolas": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "28": {
+  "Ulf": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "Urlaub",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "Urlaub",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Pauline": [
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "15:00–19:00 Uhr",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "29": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "Urlaub",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Imke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "Urlaub",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung (ab 15:30)",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "15:00–19:00 Uhr",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "30": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "15:00–19:00 Uhr",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "31": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Imke": [
+   "FD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "08:30–17:00 Uhr",
+   "15:00–19:00 Uhr",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "32": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "Urlaub",
+   "Urlaub",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "Dienst"
+  ],
+  "Nadine": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "33": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "Dienst"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "34": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Anmeldung",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "35": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "Urlaub",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "36": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "Frei (Notdienst)",
+   "Notdienst (20–8 Uhr)",
+   "Frei (Notdienst)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "Frei (Notdienst)",
+   "Notdienst (20–8 Uhr)",
+   "Frei (Notdienst)",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "37": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Imke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "Urlaub",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "38": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "Dienst"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "39": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "FD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "Dienst"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "40": {
+  "Ulf": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Feiertag"
+  ],
+  "Florian": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag"
+  ],
+  "Lisa": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Feiertag"
+  ],
+  "Deborah": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "–",
+   "Feiertag"
+  ],
+  "Imke": [
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "Feiertag"
+  ],
+  "Nadine": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "Feiertag"
+  ],
+  "Nicolas": [
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "Feiertag"
+  ],
+  "Alyssa": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "Feiertag"
+  ],
+  "Pauline": [
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "Feiertag"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag"
+  ]
+ },
+ "41": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "42": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "43": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "44": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Dienst"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "45": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "Krank",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "Dienst"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "FD: Assistenz Ulf",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "46": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "Dienst"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "47": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "Dienst"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "48": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "–",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "SD: Assistenz Ulf",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "Urlaub",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "FD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "49": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Notdienst (20–8 Uhr)",
+   "Urlaub",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Imke": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "Frei (Notdienst)",
+   "Notdienst (20–8 Uhr)",
+   "Frei (Notdienst)",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "Urlaub",
+   "Urlaub",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "50": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "Dienst"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "SD: Anmeldung",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Behandlung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "51": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "Dienst"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "52": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf + Auffüllen",
+   "FD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Deborah": [
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Urlaub",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Wilke OP",
+   "Urlaub",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "Urlaub",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "SD: Assistenz Ulf",
+   "FD: Assistenz Lisa OP",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Anmeldung",
+   "SCHULE",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Feiertag"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Feiertag"
+  ]
+ },
+ "53": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "Urlaub",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "Urlaub",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "Urlaub",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Geschlossen"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "Feiertag",
+   "Geschlossen"
+  ]
+ },
+ "54": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "Dienst"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Dienst"
+  ]
+ },
+ "55": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "–"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "Dienst"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "SD: Anmeldung",
+   "FD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "SD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "FD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "SD: Behandlung",
+   "SD: Behandlung",
+   "SD: Assistenz Lisa OP + Auffüllen",
+   "FD: Behandlung",
+   "Dienst"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ },
+ "56": {
+  "Ulf": [
+   "09:00–17:00",
+   "09:00–17:00",
+   "09:00–17:00",
+   "–",
+   "–",
+   "–"
+  ],
+  "Wilke": [
+   "FD (09–16)",
+   "SD (12–19)",
+   "FD OP",
+   "SD (12–19)",
+   "FD OP",
+   "Dienst"
+  ],
+  "Florian": [
+   "SD (13–19)",
+   "FD (09–14)",
+   "SD (12–19)",
+   "FD (09–16)",
+   "FD (09–16)",
+   "–"
+  ],
+  "Lisa": [
+   "OP Ganztag",
+   "FD (09–16)",
+   "09–12 Uhr",
+   "OP Ganztag",
+   "SD (12–19)",
+   "–"
+  ],
+  "Hanne": [
+   "SD (11–19)",
+   "FD (09–17)",
+   "SD (11–19)",
+   "FD (09–17)",
+   "–",
+   "–"
+  ],
+  "Kristin": [
+   "FD: Behandlung",
+   "SD: Assistenz Ulf + Auffüllen",
+   "SD: Assistenz Ulf",
+   "FD: Anmeldung",
+   "SD: Anmeldung + Bestellungen",
+   "–"
+  ],
+  "Deborah": [
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Assistenz Ulf",
+   "FD: Behandlung",
+   "–",
+   "–"
+  ],
+  "Imke": [
+   "SD: Anmeldung",
+   "SD: Behandlung",
+   "FD: Assistenz Wilke OP",
+   "SD: Anmeldung",
+   "FD: Assistenz Wilke OP",
+   "–"
+  ],
+  "Nadine": [
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "SD: Anmeldung",
+   "SD: Assistenz Lisa OP",
+   "FD: Anmeldung",
+   "–"
+  ],
+  "Nicolas": [
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "FD: Anmeldung",
+   "FD: Assistenz Lisa OP",
+   "SD: Anmeldung",
+   "–"
+  ],
+  "Alyssa": [
+   "FD: Anmeldung",
+   "FD: Behandlung",
+   "SD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30)",
+   "–"
+  ],
+  "Pauline": [
+   "SD: Assistenz Ulf",
+   "FD: Behandlung",
+   "SCHULE",
+   "SD: Behandlung (ab 15:30) + Auffüllen",
+   "FD: Behandlung",
+   "–"
+  ],
+  "Molly": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Matthias": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ],
+  "Nina": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "Dienst"
+  ],
+  "Emilia": [
+   "–",
+   "–",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ }
+}

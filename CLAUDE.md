@@ -22,6 +22,17 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
   `python -m planner.samstag --schreiben`; nach Personaländerung neu erzeugen). Geschlossene Tage: `PRAXIS_GESCHLOSSEN`.
 - Sono bei Ulf: faire Rotation im Planer (`ulf_historie`, alle außer Pauline).
 
+## Grundplan: eingefroren / leer (seit 28.12.2026, Wunsch des Nutzers)
+- Wochen bis intern 56 (KW 3/2027) sind eingefroren: `plan_fest.json` = Grundplan, wie er am 28.12. angezeigt
+  wurde. Diese Wochen werden NIE mehr neu berechnet (nur neu eingetragener/gestrichener Urlaub/Krank wirkt).
+- Spätere Wochen sind leer, nur Urlaub/Krank/Feiertag/Geschlossen. Der alte Scheduler läuft nur noch als
+  „Vorlage“ (`_vorlage_cache`) für den 🤖-Vorschlag.
+- 🤖 füllt NUR leere Zellen (`ist_leer()` in planner/planer.py); Übernehmen prüft das serverseitig nochmal.
+- „Reset“ (Woche löschen) und „Neu“ wurden entfernt, `/api/overrides/clear` antwortet 410.
+- Ursache des Vorfalls: Grundplan wurde bei jedem Neustart/Urlaubsänderung neu gerechnet (Kaskade über alle
+  Folgewochen), und parallele GitHub-Pushes konnten sich gegenseitig verlieren (jetzt: Warteschlange pro Datei,
+  immer neuester Stand, Wiederholung bei Fehler).
+
 ## Daten und Persistenz
 - `overrides.json`, `vacation_overrides.json`, `overtime_rotation.json`, `dismissed_issues.json`
   werden von der App per GitHub-Contents-API auf `main` committet (Env: `GITHUB_TOKEN`).
@@ -73,4 +84,4 @@ Flask-PWA zur Dienstplanung (FD/SD, Urlaub, Krank, Überstunden). Deployt auf Re
 - Übergabe-Dokument: `docs/planer.md` – zuerst lesen, nicht den ganzen Code.
 - Regelwerk-Entwurf mit offenen Fragen: `docs/regeln.md`; Muster der echten Wochen: `docs/analyse.md` (generiert).
 - Code in `planner/`, Oberfläche in `static/vorschlag.js` (index.html dafür nicht lesen).
-- Vorschläge nur sichtbar mit Env `VORSCHLAG_AKTIV=1` (live aktuell aus).
+- Vorschläge nur sichtbar mit Env `VORSCHLAG_AKTIV=1` (live an). Füllt nur leere Zellen.

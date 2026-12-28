@@ -1505,12 +1505,9 @@
       <span class="ot-topbar-badge" id="overtime-badge" style="display:none">0</span>
       <span class="btn-lbl">ÜS-Abbau</span>
     </button>
-    <button class="btn btn-ghost edit-only" id="btn-clear-kw">
-      <span class="btn-icon">↩</span><span class="btn-lbl">Reset</span>
-    </button>
-    <button class="btn btn-ghost edit-only" id="btn-regen">
-      <span class="btn-icon">⟳</span><span class="btn-lbl">Neu</span>
-    </button>
+    <!-- "Reset" (alle manuellen Einträge der Woche löschen) und "Neu" (Plan neu
+         generieren) wurden am 28.12.2026 entfernt: manuelle Einträge dürfen nie
+         verloren gehen, geplant wird nur noch per 🤖 in leere Zellen. -->
   </div>
 </div>
 
@@ -2613,7 +2610,7 @@ function closePopup() {
 }
 
 // ── Edit buttons ──────────────────────────────────────────────────────────
-btnClearKw.addEventListener("click", async () => {
+btnClearKw?.addEventListener("click", async () => {
   if (!confirm(`Alle manuellen Änderungen für ${kwText(currentKw)} zurücksetzen?`)) return;
   const r = await fetch(`/api/overrides/clear/${currentKw}`, { method: "POST" });
   if (r.status === 403) { showToast("Nicht autorisiert", "err"); return; }
@@ -2621,7 +2618,7 @@ btnClearKw.addEventListener("click", async () => {
   loadKw(currentKw);
 });
 
-btnRegen.addEventListener("click", async () => {
+btnRegen?.addEventListener("click", async () => {
   showLoading("Generiere Plan aus Regeln…");
   const r = await fetch("/api/regenerate", { method: "POST" });
   if (r.status === 403) { showToast("Nicht autorisiert", "err"); hideLoading(); return; }

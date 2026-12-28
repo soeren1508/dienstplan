@@ -37,36 +37,63 @@ PLANER: dict[str, Planer] = {p.name: p for p in (BaselinePlaner(),)}
 STANDARD = "baseline"   # wird unten auf "loeser" gesetzt
 
 
+def ist_leer(wert) -> bool:
+    """Leere Zelle ("–", "-", "") ohne Notiz. Nur solche Zellen darf ein
+    Vorschlag füllen."""
+    z = parse(wert)
+    return z.leer and not z.notiz.strip()
+
+
+def _mit_vorlage(w: Woche) -> Woche:
+    """Leere Zellen, die der Löser nicht selbst plant (Ärzte, Hanne, Samstage …),
+    aus der Vorlage des alten Schedulers vorbelegen. Volle Zellen bleiben."""
+    if not w.vorlage:
+        return w
+    from .regeln import PLANBAR
+    plan = {p: list(w.plan.get(p, ["–"] * 6)) for p in ALL_PERSONS}
+    for p in ALL_PERSONS:
+        v = w.vorlage.get(p)
+        if not v:
+            continue
+        for di in range(6):
+            if ist_leer(plan[p][di]) and (p not in PLANBAR or di == 5):
+                plan[p][di] = v[di]
+    return w.kopie_mit(plan)
+
+
 def vorschlag(w: Woche, planer: str | None = None) -> dict:
-    """Vorschlag berechnen: gesperrte Zellen erzwingen, Änderungen auflisten.
+    """Vorschlag berechnen – NUR für leere Zellen.
+
+    Alles, was schon im Plan steht (manuell eingetragen, eingefrorener alter
+    Plan, Urlaub/Krank/Feiertag), bleibt unverändert und wird nie überschrieben.
 
     Rückgabe:
         plan        kompletter Vorschlagsplan
-        aenderungen [{person, di, alt, neu}]  nur Zellen, die sich ändern würden
+        aenderungen [{person, di, alt, neu}]  nur Zellen, die gefüllt würden
     """
-    roh = PLANER[planer or STANDARD].plane(w)
-    plan = {p: list(roh.get(p, w.plan.get(p, ["–"] * 6))) for p in ALL_PERSONS}
-    fest = feste_zellen(w)
-    for p, di in fest:
-        plan[p][di] = w.plan[p][di]
+    w2 = _mit_vorlage(w)
+    roh = PLANER[planer or STANDARD].plane(w2)
+    plan = {p: list(roh.get(p, w2.plan.get(p, ["–"] * 6))) for p in ALL_PERSONS}
+    for p in ALL_PERSONS:
+        for di in range(6):
+            if not ist_leer(w.plan[p][di]) or di in w.gesperrt.get(p, {}):
+                plan[p][di] = w.plan[p][di]
     aenderungen = [
         {"person": p, "di": di, "alt": w.plan[p][di], "neu": plan[p][di]}
         for p in ALL_PERSONS for di in range(6)
-        if (p, di) not in fest and plan[p][di] != w.plan[p][di]
+        if plan[p][di] != w.plan[p][di]
     ]
     return {"plan": plan, "aenderungen": aenderungen}
 
 
-FEST_GRUENDE = ("Urlaub", "Krank", "Feiertag")
-
-
 def feste_zellen(w: Woche) -> set[tuple[str, int]]:
-    """Zellen, die ein Vorschlag nie ändern darf: manuelle Einträge sowie
-    Urlaub/Krank/Feiertag aus der Urlaubsplanung."""
+    """Zellen, die ein Planer nie ändern darf: alles, was nicht leer ist
+    (manuelle Einträge, eingefrorener Plan, Urlaub/Krank/Feiertag)."""
     fest = {(p, di) for p, tage in w.gesperrt.items() for di in tage}
     for p in ALL_PERSONS:
+        row = w.plan.get(p, ["–"] * 6)
         for di in range(6):
-            if parse(w.plan.get(p, ["–"] * 6)[di]).abwesend in FEST_GRUENDE:
+            if not ist_leer(row[di]):
                 fest.add((p, di))
     return fest
 
@@ -93,7 +120,7 @@ def nur_eingaben(w: Woche, personen) -> Woche:
         for di in range(6):
             if not parse(plan[p][di]).abwesend:
                 plan[p][di] = "–"
-    return Woche(w.kw, w.dates, plan, eing, w.urlaub, w.krank, w.ulf_historie)
+    return Woche(w.kw, w.dates, plan, eing, w.urlaub, w.krank, w.ulf_historie, w.vorlage)
 
 
 # Neuer Planer (am Dateiende importiert, um Zirkelbezug zu vermeiden)

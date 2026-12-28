@@ -32,6 +32,9 @@ class Woche:
     krank: dict[str, set] = field(default_factory=dict)
     # Wie oft war wer in den letzten Wochen bei Ulf (Sono)? Für die faire Rotation.
     ulf_historie: dict[str, int] = field(default_factory=dict)
+    # Plan des alten scheduler.py für diese Woche (Ärzte-Zeiten, Hanne-Muster,
+    # Samstags-Rotation …). Wird nur als Vorschlag in LEERE Zellen übernommen.
+    vorlage: dict[str, list[str]] = field(default_factory=dict)
 
     @property
     def gerade(self) -> bool:
@@ -42,7 +45,7 @@ class Woche:
 
     def kopie_mit(self, plan: dict[str, list[str]]) -> "Woche":
         return Woche(self.kw, self.dates, plan, self.gesperrt, self.urlaub, self.krank,
-                     self.ulf_historie)
+                     self.ulf_historie, self.vorlage)
 
 
 def _app():

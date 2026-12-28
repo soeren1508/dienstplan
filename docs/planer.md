@@ -81,3 +81,10 @@ Nach Korrektur + neuen Regeln (01.11.): siehe `docs/analyse.md` Abschnitt 3 – 
 - OR-Tools verworfen: Installation zu schwer für Render Free (512 MB, zieht pandas/numpy).
 - FD/SD-Ausgleich zuerst über die TFA-Gruppe (so zählt die FD/SD-Zeile der App), dann über alle.
 - Langzeit-Kranke (`einstellungen.LANGZEIT_KRANK`) werden in nicht-manuellen Zellen als „Krank“ eingetragen.
+
+
+## Stand 28.12.2026 – nur noch leere Zellen
+- Angezeigter Grundplan: bis KW 3/2027 eingefroren (`plan_fest.json`), danach leer (nur Urlaub/Krank/Feiertag).
+- `vorschlag()` belegt leere Zellen von Ärzten/Hanne/Samstag aus `Woche.vorlage` (alter Scheduler) vor,
+  der Löser plant die leeren TFA-/Azubi-Zellen. Alles Nicht-Leere ist fest (`feste_zellen`).
+- `uebernehmen` schreibt nur in Zellen, die im aktuellen Plan leer sind.

@@ -10,7 +10,8 @@ Oberfläche zeigt den Knopf nicht an → im Live-Betrieb ändert sich nichts.
     POST /api/vorschlag/<kw>/uebernehmen  {zellen: [{person, di, neu}]} → Overrides
 
 Ablehnen = einfach schließen; es wird nichts gespeichert.
-Gesperrte Zellen (bereits manuell eingetragen) werden nie überschrieben.
+Vorgeschlagen und übernommen werden NUR leere Zellen – nichts, was schon im
+Plan steht (manuell, eingefroren, Urlaub/Krank/Feiertag), wird je überschrieben.
 """
 
 from __future__ import annotations
@@ -23,6 +24,7 @@ from config import ALL_PERSONS
 from .planer import STANDARD, vorschlag
 from .regeln import REGELN, TAGE, bewertung
 from .woche import Woche
+from .planer import ist_leer
 
 
 def aktiv() -> bool:
@@ -30,7 +32,7 @@ def aktiv() -> bool:
 
 
 def register(app, *, require_auth, load_overrides, save_overrides, plan_for_kw,
-             get_vac, get_krank):
+             get_vac, get_krank, get_vorlage=lambda kw: {}):
     bp = Blueprint("vorschlag", __name__)
     regel_text = {r.id: r.text for r in REGELN}
 
@@ -41,7 +43,8 @@ def register(app, *, require_auth, load_overrides, save_overrides, plan_for_kw,
                     for p, d in ov.get(str(kw), {}).items() if p in ALL_PERSONS}
         from .woche import ulf_historie
         return Woche(kw, week_dates(kw), plan_for_kw(kw, ov), gesperrt,
-                     get_vac(), get_krank(), ulf_historie(lambda k: plan_for_kw(k, ov), kw))
+                     get_vac(), get_krank(), ulf_historie(lambda k: plan_for_kw(k, ov), kw),
+                     vorlage=get_vorlage(kw))
 
     def _kurz(b):
         return {
@@ -81,6 +84,7 @@ def register(app, *, require_auth, load_overrides, save_overrides, plan_for_kw,
             abort(404)
         zellen = (request.get_json() or {}).get("zellen", [])
         ov = load_overrides()
+        aktuell = plan_for_kw(kw, ov)
         kw_ov = ov.setdefault(str(kw), {})
         uebernommen, uebersprungen = 0, 0
         for z in zellen:
@@ -88,8 +92,8 @@ def register(app, *, require_auth, load_overrides, save_overrides, plan_for_kw,
             if p not in ALL_PERSONS or di not in {str(i) for i in range(6)} or not isinstance(neu, str):
                 uebersprungen += 1
                 continue
-            if di in kw_ov.get(p, {}):
-                uebersprungen += 1   # manueller Eintrag hat Vorrang
+            if di in kw_ov.get(p, {}) or not ist_leer(aktuell.get(p, ["–"] * 6)[int(di)]):
+                uebersprungen += 1   # manueller/vorhandener Eintrag hat Vorrang
                 continue
             kw_ov.setdefault(p, {})[di] = neu
             uebernommen += 1

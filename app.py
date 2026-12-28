@@ -85,8 +85,72 @@ def _github_pull(filename: str) -> str | None:
         print(f"[GitHub] Pull {filename} fehlgeschlagen: {e}")
         return None
 
+# Pro Datei nur EIN Push gleichzeitig, immer mit dem neuesten Inhalt.
+# Früher lief jeder Push in einem eigenen Thread: zwei schnelle Änderungen
+# holten denselben SHA, der zweite PUT scheiterte (409) und die Änderung lag
+# nur noch lokal – nach dem nächsten Render-Neustart war sie weg.
+_push_lock    = threading.Lock()
+_push_pending: dict[str, tuple[str, str]] = {}   # filename -> (content, message)
+_push_worker_aktiv: set[str] = set()
+
+
+def _github_put(filename: str, content: str, message: str) -> bool:
+    url = f"{GITHUB_API}/repos/{GITHUB_REPO}/contents/{filename}"
+    headers = _gh_headers()
+    sha = None
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=10) as r:
+            sha = json.loads(r.read()).get("sha")
+    except Exception:
+        pass
+    body: dict = {
+        "message": message,
+        "content": base64.b64encode(content.encode("utf-8")).decode(),
+        "branch": "main",
+    }
+    if sha:
+        body["sha"] = sha
+    try:
+        req = urllib.request.Request(
+            url, data=json.dumps(body).encode(), headers=headers, method="PUT"
+        )
+        with urllib.request.urlopen(req, timeout=15):
+            pass
+        print(f"[GitHub] {filename} gespeichert ✓")
+        return True
+    except Exception as e:
+        print(f"[GitHub] Push {filename} fehlgeschlagen: {e}")
+        return False
+
+
+def _push_worker(filename: str):
+    import time
+    fehler = 0
+    while True:
+        with _push_lock:
+            job = _push_pending.pop(filename, None)
+            if job is None:
+                _push_worker_aktiv.discard(filename)
+                return
+        ok = _github_put(filename, *job)
+        if ok:
+            fehler = 0
+            continue
+        fehler += 1
+        with _push_lock:
+            # Fehlgeschlagen: erneut versuchen, außer es wartet schon ein neuerer Stand
+            _push_pending.setdefault(filename, job)
+        if fehler >= 8:
+            print(f"[GitHub] {filename}: Push endgültig fehlgeschlagen – bleibt lokal")
+            with _push_lock:
+                _push_worker_aktiv.discard(filename)
+            return
+        time.sleep(min(2 ** fehler, 30))
+
+
 def _github_push(filename: str, content: str, message: str = "Auto-save"):
-    """Schreibt eine Datei in das GitHub-Repo (im Hintergrund).
+    """Schreibt eine Datei in das GitHub-Repo (im Hintergrund, nacheinander).
     [skip render] verhindert, dass Render bei Daten-Commits neu deployt
     ([skip deploy] kennt Render NICHT -- das war die Ursache der Neustart-Schleife)."""
     if not GITHUB_TOKEN:
@@ -94,34 +158,12 @@ def _github_push(filename: str, content: str, message: str = "Auto-save"):
     # Sicherstellen, dass Daten-Commits keinen Render-Deploy auslösen
     if "[skip render]" not in message:
         message = message + " [skip render] [skip ci]"
-    def _do():
-        url = f"{GITHUB_API}/repos/{GITHUB_REPO}/contents/{filename}"
-        headers = _gh_headers()
-        # Aktuellen SHA holen (nötig für Update)
-        sha = None
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=10) as r:
-                sha = json.loads(r.read()).get("sha")
-        except Exception:
-            pass
-        body: dict = {
-            "message": message,
-            "content": base64.b64encode(content.encode("utf-8")).decode(),
-            "branch": "main",
-        }
-        if sha:
-            body["sha"] = sha
-        try:
-            req = urllib.request.Request(
-                url, data=json.dumps(body).encode(), headers=headers, method="PUT"
-            )
-            with urllib.request.urlopen(req, timeout=15):
-                pass
-            print(f"[GitHub] {filename} gespeichert ✓")
-        except Exception as e:
-            print(f"[GitHub] Push {filename} fehlgeschlagen: {e}")
-    threading.Thread(target=_do, daemon=True).start()
+    with _push_lock:
+        _push_pending[filename] = (content, message)
+        if filename in _push_worker_aktiv:
+            return
+        _push_worker_aktiv.add(filename)
+    threading.Thread(target=_push_worker, args=(filename,), daemon=True).start()
 
 def _sync_from_github():
     """Beim Start: Overrides von GitHub laden (aktuellster Stand)."""
@@ -230,7 +272,7 @@ def _get_all_krank():
 
 
 def _generate_all():
-    global _plan_cache
+    global _plan_cache, _vorlage_cache
     all_vac   = _get_all_vac()
     all_krank = _get_all_krank()
     auffl   = {p: 0 for p in ALL_PERSONS}
@@ -276,12 +318,56 @@ def _generate_all():
         for kw in range(17, 24):
             plans[kw] = generate_week(kw, all_vac, auffl, all_krank)
 
-    # KW24/2026 … KW52/2027: auto-generiert (durchlaufende Wochennummer, siehe config)
+    # KW24/2026 … KW52/2027: Vorlage des alten Schedulers (durchlaufende Wochennummer).
+    # Die Vorlage wird NICHT mehr angezeigt – nur der 🤖-Vorschlag nutzt sie.
     from config import KW_LETZTE
     for kw in range(24, KW_LETZTE + 1):
         plans[kw] = generate_week(kw, all_vac, auffl, all_krank)
 
-    _plan_cache = plans
+    _vorlage_cache = plans
+    _plan_cache = {kw: _anzeige_basis(kw, plans[kw]) for kw in plans}
+
+
+# ---------------------------------------------------------------------------
+# Angezeigter Grundplan (seit 28.12.2026)
+#   - Wochen bis einschließlich KW 3/2027 (intern 56) sind eingefroren
+#     (plan_fest.json): sie ändern sich nie mehr durch eine Neuberechnung.
+#   - Spätere Wochen sind leer, nur Urlaub/Krank/Feiertag stehen drin.
+#     Geplant wird erst, wenn jemand in der Woche auf 🤖 drückt und übernimmt.
+#   Manuelle Einträge (overrides.json) liegen immer darüber.
+# ---------------------------------------------------------------------------
+PLAN_FEST_PATH = DIENSTPLAN_DIR / "plan_fest.json"
+_FAKTEN = ("Urlaub", "Krank", "Feiertag")
+try:
+    _plan_fest = {int(k): v for k, v in json.loads(PLAN_FEST_PATH.read_text(encoding="utf-8")).items()
+                  if k.isdigit()}
+except Exception as e:
+    print(f"[WARNUNG] plan_fest.json nicht lesbar: {e}")
+    _plan_fest = {}
+_vorlage_cache: dict[int, dict] = {}
+
+
+def _fakt(wert) -> bool:
+    from planner.zellen import parse
+    return parse(wert).abwesend in _FAKTEN
+
+
+def _anzeige_basis(kw: int, vorlage: dict) -> dict:
+    fest = _plan_fest.get(kw)
+    out = {}
+    for p in ALL_PERSONS:
+        v_row = list(vorlage.get(p, ["–"] * 6))
+        if fest is None:
+            out[p] = [v if _fakt(v) else "–" for v in v_row]
+            continue
+        row = list(fest.get(p, ["–"] * 6))
+        for di in range(6):
+            if _fakt(v_row[di]) and not _fakt(row[di]):
+                row[di] = v_row[di]          # neu eingetragener Urlaub/Krank
+            elif _fakt(row[di]) and row[di] in ("Urlaub", "Krank") and not _fakt(v_row[di]):
+                row[di] = "–"                # Urlaub/Krank wieder gestrichen
+        out[p] = row
+    return out
 
 
 # Beim Start (auch unter Gunicorn): Overrides von GitHub laden, Plan generieren
@@ -517,10 +603,8 @@ def api_regenerate():
 @app.route("/api/overrides/clear/<int:kw>", methods=["POST"])
 @require_auth
 def api_clear_kw(kw):
-    overrides = _load_overrides()
-    overrides.pop(str(kw), None)
-    _save_overrides(overrides)
-    return jsonify({"ok": True})
+    # Abgeschaltet: hat mit einem Tipp alle manuellen Einträge einer Woche gelöscht.
+    return jsonify({"ok": False, "error": "Woche zurücksetzen ist abgeschaltet"}), 410
 
 
 @app.route("/api/absence", methods=["POST"])
@@ -1147,6 +1231,7 @@ _vorschlag_api.register(
     plan_for_kw=_plan_for_kw,
     get_vac=_get_all_vac,
     get_krank=_get_all_krank,
+    get_vorlage=lambda kw: _vorlage_cache.get(kw, {}),
 )
 
 
