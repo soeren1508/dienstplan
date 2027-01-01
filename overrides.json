@@ -2431,7 +2431,7 @@
       "3": "Schule",
       "4": "Schule",
       "0": "FD: Assistenz Wilke",
-      "1": "FD: Assistenz Ulf",
+      "1": "SD: Assistenz Ulf",
       "2": "FD: Assistenz Wilke"
     },
     "Kristin": {
@@ -2443,7 +2443,7 @@
     },
     "Deborah": {
       "0": "SD: Anmeldung",
-      "1": "SD: Assistenz Ulf",
+      "1": "FD: Assistenz Ulf",
       "3": "SD: Anmeldung",
       "4": "SD: Anmeldung",
       "2": "SD: Anmeldung"
